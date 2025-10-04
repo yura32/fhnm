@@ -6,3 +6,4 @@ Line from commit #5
 Line from commit #6
 Line from commit #7
 Line from commit #8
+Line from commit #9
